@@ -247,11 +247,12 @@ export type TaskType = {
   _id: string;
   title: string;
   description?: string;
-  project?: {
+  project: {
     _id: string;
     emoji: string;
     name: string;
   };
+  workspace: string;
   priority: TaskPriorityEnumType;
   status: TaskStatusEnumType;
   assignedTo: {

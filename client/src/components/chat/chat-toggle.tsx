@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { MessageCircle, X } from "lucide-react";
+import { MessageCircle } from "lucide-react";
 import { Button } from "../ui/button";
 import { WorkspaceChat } from "./workspace-chat";
 import {

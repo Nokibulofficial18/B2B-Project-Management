@@ -38,7 +38,7 @@ export function WorkspaceChat({ workspaceId, currentUserId }: ChatProps) {
   const { toast } = useToast();
 
   // Fetch messages
-  const { data: messagesData, refetch } = useQuery({
+  const { data: messagesData } = useQuery({
     queryKey: ["workspace-messages", workspaceId],
     queryFn: () => getWorkspaceMessagesQueryFn({ workspaceId }),
     refetchInterval: 3000, // Poll every 3 seconds for new messages

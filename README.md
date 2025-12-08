@@ -252,7 +252,7 @@ Contributions are welcome! Please follow these steps:
 
 ## 👨‍💻 Author
 
-**Nokibul Islam**
+**Nokibul Hasan Mojumder Tasir**
 - GitHub: [@Nokibulofficial18](https://github.com/Nokibulofficial18)
 
 

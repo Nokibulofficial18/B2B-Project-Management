@@ -228,7 +228,7 @@ export default function CreateTaskForm(props: {
                   form.setValue("description", description);
                 }}
                 onEstimationGenerated={(data) => {
-                  form.setValue("priority", data.priority);
+                  form.setValue("priority", data.priority as "LOW" | "MEDIUM" | "HIGH");
                 }}
               />
               <AISubtaskGenerator

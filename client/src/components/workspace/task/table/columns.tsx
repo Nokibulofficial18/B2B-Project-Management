@@ -10,7 +10,6 @@ import {
   SelectContent,
   SelectItem,
   SelectTrigger,
-  SelectValue,
 } from "@/components/ui/select";
 import {
   TaskPriorityEnum,
@@ -210,9 +209,6 @@ export const getColumns = (projectId?: string): ColumnDef<TaskType>[] => {
             <SelectContent>
               {statuses.map((status) => {
                 const StatusIcon = status.icon;
-                const statusEnumKey = formatStatusToEnum(
-                  status.value
-                ) as TaskStatusEnumType;
                 return (
                   <SelectItem key={status.value} value={status.value}>
                     <div className="flex items-center gap-2">
